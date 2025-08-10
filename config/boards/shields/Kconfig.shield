@@ -1,3 +1,3 @@
-config SHIELD_CALDERA_LEFT
+config SHIELD_keyboard
     def_bool $(shields_list_contains,keyboard)
 
